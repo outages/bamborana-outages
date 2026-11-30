@@ -4,15 +4,15 @@
     "name": "Bambora North America",
     "url": "https://status.na.bambora.com",
     "time_zone": "America/Los_Angeles",
-    "updated_at": "2026-11-29T22:40:46.677-08:00"
+    "updated_at": "2026-11-30T13:36:51.824-08:00"
   },
   "components": [
     {
       "id": "lmm3y57mtffz",
       "name": "Credit and Debit Card Payments",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-12T15:38:07.373-07:00",
-      "updated_at": "2026-11-03T13:00:07.573-08:00",
+      "updated_at": "2026-11-30T13:36:51.395-08:00",
       "position": 1,
       "description": null,
       "showcase": false,
@@ -25,9 +25,9 @@
     {
       "id": "3j21h38n1rd1",
       "name": "TD",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-17T14:58:10.538-07:00",
-      "updated_at": "2026-11-03T13:00:07.679-08:00",
+      "updated_at": "2026-11-30T13:36:51.507-08:00",
       "position": 1,
       "description": "Credit card processing for TD merchants",
       "showcase": false,
@@ -40,7 +40,7 @@
     {
       "id": "2k8htkqk5ghw",
       "name": "Acquirers",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-28T13:22:15.087-07:00",
       "updated_at": "2018-11-09T14:47:59.115-08:00",
       "position": 2,
@@ -65,9 +65,9 @@
     {
       "id": "tpvhhtslhvh3",
       "name": "First Data",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-28T13:22:39.441-07:00",
-      "updated_at": "2026-11-03T13:00:07.781-08:00",
+      "updated_at": "2026-11-30T13:36:51.529-08:00",
       "position": 2,
       "description": "Credit card processing for First Data merchants",
       "showcase": false,
@@ -80,9 +80,9 @@
     {
       "id": "jn3qknr2znhd",
       "name": "Batch and Bank to Bank Payments",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-28T13:19:54.879-07:00",
-      "updated_at": "2026-11-03T13:00:07.864-08:00",
+      "updated_at": "2026-11-30T13:36:51.549-08:00",
       "position": 3,
       "description": "Batch and bank to bank related products and services including Batch Payment and Reporting APIs.",
       "showcase": false,
@@ -95,9 +95,9 @@
     {
       "id": "yn0x5x1xp24s",
       "name": "Global Payments",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-28T13:26:14.363-07:00",
-      "updated_at": "2026-11-03T13:00:07.954-08:00",
+      "updated_at": "2026-11-30T13:36:51.572-08:00",
       "position": 3,
       "description": "Credit card processing for Global Payments merchants",
       "showcase": false,
@@ -110,9 +110,9 @@
     {
       "id": "md5ddnfxqw6t",
       "name": "Elavon",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-28T13:26:57.554-07:00",
-      "updated_at": "2026-11-03T13:00:08.038-08:00",
+      "updated_at": "2026-11-30T13:36:51.594-08:00",
       "position": 4,
       "description": "Credit card payments for Elavon merchants",
       "showcase": false,
@@ -125,9 +125,9 @@
     {
       "id": "d4bgz01l6nt2",
       "name": "Onboarding",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-28T13:30:37.183-07:00",
-      "updated_at": "2026-11-03T13:00:08.112-08:00",
+      "updated_at": "2026-11-30T13:36:51.613-08:00",
       "position": 4,
       "description": "Onboarding related products and services including the Onboarding API and hosted screens.",
       "showcase": false,
@@ -140,9 +140,9 @@
     {
       "id": "2lwzc7k0f33q",
       "name": "Chase Paymentech",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-28T13:27:29.111-07:00",
-      "updated_at": "2026-11-03T13:00:08.178-08:00",
+      "updated_at": "2026-11-30T13:36:51.635-08:00",
       "position": 5,
       "description": "Credit card payments for Chase Paymentech merchants",
       "showcase": false,
@@ -155,9 +155,9 @@
     {
       "id": "lrvwsh919pgt",
       "name": "Fraud Defence",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-10-15T20:10:52.835-07:00",
-      "updated_at": "2026-11-03T13:00:08.226-08:00",
+      "updated_at": "2026-11-30T13:36:51.654-08:00",
       "position": 5,
       "description": "Fraud defence related products and services such as eID verify and CAV.",
       "showcase": false,
@@ -170,9 +170,9 @@
     {
       "id": "jbg5nd57jz6q",
       "name": "Merchant Portal",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-12T15:38:07.395-07:00",
-      "updated_at": "2026-11-03T13:00:08.280-08:00",
+      "updated_at": "2026-11-30T13:36:51.673-08:00",
       "position": 6,
       "description": "https://web.na.bambora.com/admin",
       "showcase": false,
@@ -185,9 +185,9 @@
     {
       "id": "k7n48rhgv5lh",
       "name": "TSYS (Vital)",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-28T13:28:13.647-07:00",
-      "updated_at": "2026-11-03T13:00:08.441-08:00",
+      "updated_at": "2026-11-30T13:36:51.696-08:00",
       "position": 6,
       "description": "Credit card processing for TSYS merchants",
       "showcase": false,
@@ -200,9 +200,9 @@
     {
       "id": "zf6c01sl8prx",
       "name": "Desjardins",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-28T13:28:43.233-07:00",
-      "updated_at": "2026-11-03T13:00:08.497-08:00",
+      "updated_at": "2026-11-30T13:36:51.717-08:00",
       "position": 7,
       "description": "Credit card processing for Desjardins merchants",
       "showcase": false,
@@ -215,9 +215,9 @@
     {
       "id": "x73lwmcxxgmk",
       "name": "Customer Care",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-10-15T20:11:49.056-07:00",
-      "updated_at": "2026-06-17T08:47:38.651-07:00",
+      "updated_at": "2026-11-30T13:36:51.737-08:00",
       "position": 7,
       "description": "Customer care channels including email and telephone.",
       "showcase": false,
@@ -230,9 +230,9 @@
     {
       "id": "9bd3lt5dj8yk",
       "name": "Interac Online",
-      "status": "operational",
+      "status": "partial_outage",
       "created_at": "2018-09-28T13:30:04.805-07:00",
-      "updated_at": "2026-11-03T13:00:08.559-08:00",
+      "updated_at": "2026-11-30T13:36:51.757-08:00",
       "position": 8,
       "description": "Interac Online processing for CT-Payment merchants",
       "showcase": false,
@@ -243,107 +243,406 @@
       "only_show_if_degraded": false
     }
   ],
-  "incidents": [],
-  "scheduled_maintenances": [
+  "incidents": [
     {
-      "id": "4yd4sx385mvp",
-      "name": "Maintenance Activities Update",
-      "status": "scheduled",
-      "created_at": "2026-08-06T10:12:16.909-07:00",
-      "updated_at": "2026-08-06T10:12:17.069-07:00",
-      "monitoring_at": null,
+      "id": "txs9xkpkrkp5",
+      "name": "Unscheduled Maintenance",
+      "status": "monitoring",
+      "created_at": "2026-11-30T13:01:27.083-08:00",
+      "updated_at": "2026-11-30T13:36:51.807-08:00",
+      "monitoring_at": "2026-11-30T13:35:06.117-08:00",
       "resolved_at": null,
-      "impact": "maintenance",
-      "shortlink": "https://stspg.io/h5d2vdjqdn6h",
-      "started_at": "2026-08-06T10:12:16.868-07:00",
+      "impact": "critical",
+      "shortlink": "https://stspg.io/2b3rlksr921l",
+      "started_at": "2026-11-30T13:01:27.062-08:00",
       "page_id": "dm5h7g8csh93",
       "incident_updates": [
         {
-          "id": "xhclplch7psj",
-          "status": "scheduled",
-          "body": "Dear Shift4 Customer,\n\nThe previous emails regarding our maintenance windows on August 18th and 20th had incorrect start times.  The correct time for both dates is 10AM to 1PM PT.\n\nPlease reach out to our Customer Support team if you have any questions by emailing support.na@shift4.com or by calling 1-833-226-2672.\n\nThank you,\n\nShift4 Customer Support",
-          "incident_id": "4yd4sx385mvp",
-          "created_at": "2026-08-06T10:12:17.063-07:00",
-          "updated_at": "2026-08-06T10:12:17.063-07:00",
-          "display_at": "2026-08-06T10:12:17.063-07:00",
+          "id": "rz6k4lms7cwj",
+          "status": "monitoring",
+          "body": "We are continuing to monitor for any further issues.",
+          "incident_id": "txs9xkpkrkp5",
+          "created_at": "2026-11-30T13:36:51.805-08:00",
+          "updated_at": "2026-11-30T13:36:51.805-08:00",
+          "display_at": "2026-11-30T13:36:51.805-08:00",
+          "affected_components": [
+            {
+              "code": "lmm3y57mtffz",
+              "name": "Credit and Debit Card Payments",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "jbg5nd57jz6q",
+              "name": "Merchant Portal",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "jn3qknr2znhd",
+              "name": "Batch and Bank to Bank Payments",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "3j21h38n1rd1",
+              "name": "Acquirers - TD",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "tpvhhtslhvh3",
+              "name": "Acquirers - First Data",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "yn0x5x1xp24s",
+              "name": "Acquirers - Global Payments",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "md5ddnfxqw6t",
+              "name": "Acquirers - Elavon",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "2lwzc7k0f33q",
+              "name": "Acquirers - Chase Paymentech",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "k7n48rhgv5lh",
+              "name": "Acquirers - TSYS (Vital)",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "zf6c01sl8prx",
+              "name": "Acquirers - Desjardins",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "9bd3lt5dj8yk",
+              "name": "Acquirers - Interac Online",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "d4bgz01l6nt2",
+              "name": "Onboarding",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "lrvwsh919pgt",
+              "name": "Fraud Defence",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "x73lwmcxxgmk",
+              "name": "Customer Care",
+              "old_status": "major_outage",
+              "new_status": "partial_outage"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "jxsd8f9xfpgj",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "txs9xkpkrkp5",
+          "created_at": "2026-11-30T13:35:06.117-08:00",
+          "updated_at": "2026-11-30T13:35:06.117-08:00",
+          "display_at": "2026-11-30T13:35:06.117-08:00",
+          "affected_components": [
+            {
+              "code": "lmm3y57mtffz",
+              "name": "Credit and Debit Card Payments",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "jbg5nd57jz6q",
+              "name": "Merchant Portal",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "jn3qknr2znhd",
+              "name": "Batch and Bank to Bank Payments",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "3j21h38n1rd1",
+              "name": "Acquirers - TD",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "tpvhhtslhvh3",
+              "name": "Acquirers - First Data",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "yn0x5x1xp24s",
+              "name": "Acquirers - Global Payments",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "md5ddnfxqw6t",
+              "name": "Acquirers - Elavon",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "2lwzc7k0f33q",
+              "name": "Acquirers - Chase Paymentech",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "k7n48rhgv5lh",
+              "name": "Acquirers - TSYS (Vital)",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "zf6c01sl8prx",
+              "name": "Acquirers - Desjardins",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "9bd3lt5dj8yk",
+              "name": "Acquirers - Interac Online",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "d4bgz01l6nt2",
+              "name": "Onboarding",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "lrvwsh919pgt",
+              "name": "Fraud Defence",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "x73lwmcxxgmk",
+              "name": "Customer Care",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "s76zk3q4g9p6",
+          "status": "investigating",
+          "body": "We are continuing to investigate this issue.",
+          "incident_id": "txs9xkpkrkp5",
+          "created_at": "2026-11-30T13:22:43.772-08:00",
+          "updated_at": "2026-11-30T13:22:43.772-08:00",
+          "display_at": "2026-11-30T13:22:43.772-08:00",
+          "affected_components": [
+            {
+              "code": "lmm3y57mtffz",
+              "name": "Credit and Debit Card Payments",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "jbg5nd57jz6q",
+              "name": "Merchant Portal",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "jn3qknr2znhd",
+              "name": "Batch and Bank to Bank Payments",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "3j21h38n1rd1",
+              "name": "Acquirers - TD",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "tpvhhtslhvh3",
+              "name": "Acquirers - First Data",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "yn0x5x1xp24s",
+              "name": "Acquirers - Global Payments",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "md5ddnfxqw6t",
+              "name": "Acquirers - Elavon",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "2lwzc7k0f33q",
+              "name": "Acquirers - Chase Paymentech",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "k7n48rhgv5lh",
+              "name": "Acquirers - TSYS (Vital)",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "zf6c01sl8prx",
+              "name": "Acquirers - Desjardins",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "9bd3lt5dj8yk",
+              "name": "Acquirers - Interac Online",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "d4bgz01l6nt2",
+              "name": "Onboarding",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "lrvwsh919pgt",
+              "name": "Fraud Defence",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            },
+            {
+              "code": "x73lwmcxxgmk",
+              "name": "Customer Care",
+              "old_status": "major_outage",
+              "new_status": "major_outage"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "nqkn8255c6gt",
+          "status": "investigating",
+          "body": "We are currently investigating an issue which has impacted all of our services.",
+          "incident_id": "txs9xkpkrkp5",
+          "created_at": "2026-11-30T13:01:27.537-08:00",
+          "updated_at": "2026-11-30T13:01:27.537-08:00",
+          "display_at": "2026-11-30T13:01:27.537-08:00",
           "affected_components": [
             {
               "code": "lmm3y57mtffz",
               "name": "Credit and Debit Card Payments",
               "old_status": "operational",
-              "new_status": "operational"
+              "new_status": "major_outage"
             },
             {
               "code": "jbg5nd57jz6q",
               "name": "Merchant Portal",
-              "old_status": "operational",
-              "new_status": "operational"
+              "old_status": "partial_outage",
+              "new_status": "major_outage"
             },
             {
               "code": "jn3qknr2znhd",
               "name": "Batch and Bank to Bank Payments",
-              "old_status": "operational",
-              "new_status": "operational"
+              "old_status": "partial_outage",
+              "new_status": "major_outage"
             },
             {
               "code": "3j21h38n1rd1",
               "name": "Acquirers - TD",
-              "old_status": "operational",
-              "new_status": "operational"
+              "old_status": "partial_outage",
+              "new_status": "major_outage"
             },
             {
               "code": "tpvhhtslhvh3",
               "name": "Acquirers - First Data",
               "old_status": "operational",
-              "new_status": "operational"
+              "new_status": "major_outage"
             },
             {
               "code": "yn0x5x1xp24s",
               "name": "Acquirers - Global Payments",
               "old_status": "operational",
-              "new_status": "operational"
+              "new_status": "major_outage"
             },
             {
               "code": "md5ddnfxqw6t",
               "name": "Acquirers - Elavon",
               "old_status": "operational",
-              "new_status": "operational"
+              "new_status": "major_outage"
             },
             {
               "code": "2lwzc7k0f33q",
               "name": "Acquirers - Chase Paymentech",
               "old_status": "operational",
-              "new_status": "operational"
+              "new_status": "major_outage"
             },
             {
               "code": "k7n48rhgv5lh",
               "name": "Acquirers - TSYS (Vital)",
               "old_status": "operational",
-              "new_status": "operational"
+              "new_status": "major_outage"
             },
             {
               "code": "zf6c01sl8prx",
               "name": "Acquirers - Desjardins",
               "old_status": "operational",
-              "new_status": "operational"
+              "new_status": "major_outage"
             },
             {
               "code": "9bd3lt5dj8yk",
               "name": "Acquirers - Interac Online",
               "old_status": "operational",
-              "new_status": "operational"
+              "new_status": "major_outage"
             },
             {
               "code": "d4bgz01l6nt2",
               "name": "Onboarding",
               "old_status": "operational",
-              "new_status": "operational"
+              "new_status": "major_outage"
             },
             {
               "code": "lrvwsh919pgt",
               "name": "Fraud Defence",
               "old_status": "operational",
-              "new_status": "operational"
+              "new_status": "major_outage"
+            },
+            {
+              "code": "x73lwmcxxgmk",
+              "name": "Customer Care",
+              "old_status": "operational",
+              "new_status": "major_outage"
             }
           ],
           "deliver_notifications": true,
@@ -355,9 +654,9 @@
         {
           "id": "lmm3y57mtffz",
           "name": "Credit and Debit Card Payments",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-12T15:38:07.373-07:00",
-          "updated_at": "2026-11-03T13:00:07.573-08:00",
+          "updated_at": "2026-11-30T13:36:51.395-08:00",
           "position": 1,
           "description": null,
           "showcase": false,
@@ -370,9 +669,9 @@
         {
           "id": "3j21h38n1rd1",
           "name": "TD",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-17T14:58:10.538-07:00",
-          "updated_at": "2026-11-03T13:00:07.679-08:00",
+          "updated_at": "2026-11-30T13:36:51.507-08:00",
           "position": 1,
           "description": "Credit card processing for TD merchants",
           "showcase": false,
@@ -385,9 +684,9 @@
         {
           "id": "tpvhhtslhvh3",
           "name": "First Data",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-28T13:22:39.441-07:00",
-          "updated_at": "2026-11-03T13:00:07.781-08:00",
+          "updated_at": "2026-11-30T13:36:51.529-08:00",
           "position": 2,
           "description": "Credit card processing for First Data merchants",
           "showcase": false,
@@ -400,9 +699,9 @@
         {
           "id": "jn3qknr2znhd",
           "name": "Batch and Bank to Bank Payments",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-28T13:19:54.879-07:00",
-          "updated_at": "2026-11-03T13:00:07.864-08:00",
+          "updated_at": "2026-11-30T13:36:51.549-08:00",
           "position": 3,
           "description": "Batch and bank to bank related products and services including Batch Payment and Reporting APIs.",
           "showcase": false,
@@ -415,9 +714,9 @@
         {
           "id": "yn0x5x1xp24s",
           "name": "Global Payments",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-28T13:26:14.363-07:00",
-          "updated_at": "2026-11-03T13:00:07.954-08:00",
+          "updated_at": "2026-11-30T13:36:51.572-08:00",
           "position": 3,
           "description": "Credit card processing for Global Payments merchants",
           "showcase": false,
@@ -430,9 +729,9 @@
         {
           "id": "md5ddnfxqw6t",
           "name": "Elavon",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-28T13:26:57.554-07:00",
-          "updated_at": "2026-11-03T13:00:08.038-08:00",
+          "updated_at": "2026-11-30T13:36:51.594-08:00",
           "position": 4,
           "description": "Credit card payments for Elavon merchants",
           "showcase": false,
@@ -445,9 +744,9 @@
         {
           "id": "d4bgz01l6nt2",
           "name": "Onboarding",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-28T13:30:37.183-07:00",
-          "updated_at": "2026-11-03T13:00:08.112-08:00",
+          "updated_at": "2026-11-30T13:36:51.613-08:00",
           "position": 4,
           "description": "Onboarding related products and services including the Onboarding API and hosted screens.",
           "showcase": false,
@@ -460,9 +759,9 @@
         {
           "id": "2lwzc7k0f33q",
           "name": "Chase Paymentech",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-28T13:27:29.111-07:00",
-          "updated_at": "2026-11-03T13:00:08.178-08:00",
+          "updated_at": "2026-11-30T13:36:51.635-08:00",
           "position": 5,
           "description": "Credit card payments for Chase Paymentech merchants",
           "showcase": false,
@@ -475,9 +774,9 @@
         {
           "id": "lrvwsh919pgt",
           "name": "Fraud Defence",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-10-15T20:10:52.835-07:00",
-          "updated_at": "2026-11-03T13:00:08.226-08:00",
+          "updated_at": "2026-11-30T13:36:51.654-08:00",
           "position": 5,
           "description": "Fraud defence related products and services such as eID verify and CAV.",
           "showcase": false,
@@ -490,9 +789,9 @@
         {
           "id": "jbg5nd57jz6q",
           "name": "Merchant Portal",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-12T15:38:07.395-07:00",
-          "updated_at": "2026-11-03T13:00:08.280-08:00",
+          "updated_at": "2026-11-30T13:36:51.673-08:00",
           "position": 6,
           "description": "https://web.na.bambora.com/admin",
           "showcase": false,
@@ -505,9 +804,9 @@
         {
           "id": "k7n48rhgv5lh",
           "name": "TSYS (Vital)",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-28T13:28:13.647-07:00",
-          "updated_at": "2026-11-03T13:00:08.441-08:00",
+          "updated_at": "2026-11-30T13:36:51.696-08:00",
           "position": 6,
           "description": "Credit card processing for TSYS merchants",
           "showcase": false,
@@ -520,9 +819,9 @@
         {
           "id": "zf6c01sl8prx",
           "name": "Desjardins",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-28T13:28:43.233-07:00",
-          "updated_at": "2026-11-03T13:00:08.497-08:00",
+          "updated_at": "2026-11-30T13:36:51.717-08:00",
           "position": 7,
           "description": "Credit card processing for Desjardins merchants",
           "showcase": false,
@@ -533,11 +832,26 @@
           "only_show_if_degraded": false
         },
         {
+          "id": "x73lwmcxxgmk",
+          "name": "Customer Care",
+          "status": "partial_outage",
+          "created_at": "2018-10-15T20:11:49.056-07:00",
+          "updated_at": "2026-11-30T13:36:51.737-08:00",
+          "position": 7,
+          "description": "Customer care channels including email and telephone.",
+          "showcase": false,
+          "start_date": null,
+          "group_id": null,
+          "page_id": "dm5h7g8csh93",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
           "id": "9bd3lt5dj8yk",
           "name": "Interac Online",
-          "status": "operational",
+          "status": "partial_outage",
           "created_at": "2018-09-28T13:30:04.805-07:00",
-          "updated_at": "2026-11-03T13:00:08.559-08:00",
+          "updated_at": "2026-11-30T13:36:51.757-08:00",
           "position": 8,
           "description": "Interac Online processing for CT-Payment merchants",
           "showcase": false,
@@ -548,12 +862,139 @@
           "only_show_if_degraded": false
         }
       ],
-      "scheduled_for": "2026-08-18T10:00:00.000-07:00",
-      "scheduled_until": "2026-08-18T13:00:00.000-07:00"
+      "reminder_intervals": null
+    },
+    {
+      "id": "v55c1sg98cp8",
+      "name": "Merchant Portal for Batch Processing",
+      "status": "investigating",
+      "created_at": "2026-11-30T12:47:41.361-08:00",
+      "updated_at": "2026-11-30T13:01:27.510-08:00",
+      "monitoring_at": null,
+      "resolved_at": null,
+      "impact": "critical",
+      "shortlink": "https://stspg.io/qlr7hpwsbrj3",
+      "started_at": "2026-11-30T12:47:41.353-08:00",
+      "page_id": "dm5h7g8csh93",
+      "incident_updates": [
+        {
+          "id": "j1hw35dtvzdq",
+          "status": "investigating",
+          "body": "Batch files are still uploading as normal. The ability to view these batches in the merchant portal is temporarily down. We are deploying a fix for this.",
+          "incident_id": "v55c1sg98cp8",
+          "created_at": "2026-11-30T12:47:41.476-08:00",
+          "updated_at": "2026-11-30T12:47:41.476-08:00",
+          "display_at": "2026-11-30T12:47:41.476-08:00",
+          "affected_components": [
+            {
+              "code": "jbg5nd57jz6q",
+              "name": "Merchant Portal",
+              "old_status": "operational",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "jn3qknr2znhd",
+              "name": "Batch and Bank to Bank Payments",
+              "old_status": "operational",
+              "new_status": "partial_outage"
+            }
+          ],
+          "deliver_notifications": false,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "jn3qknr2znhd",
+          "name": "Batch and Bank to Bank Payments",
+          "status": "partial_outage",
+          "created_at": "2018-09-28T13:19:54.879-07:00",
+          "updated_at": "2026-11-30T13:36:51.549-08:00",
+          "position": 3,
+          "description": "Batch and bank to bank related products and services including Batch Payment and Reporting APIs.",
+          "showcase": false,
+          "start_date": null,
+          "group_id": null,
+          "page_id": "dm5h7g8csh93",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "jbg5nd57jz6q",
+          "name": "Merchant Portal",
+          "status": "partial_outage",
+          "created_at": "2018-09-12T15:38:07.395-07:00",
+          "updated_at": "2026-11-30T13:36:51.673-08:00",
+          "position": 6,
+          "description": "https://web.na.bambora.com/admin",
+          "showcase": false,
+          "start_date": null,
+          "group_id": null,
+          "page_id": "dm5h7g8csh93",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "hkvq7qkyxjk1",
+      "name": "Online Mart Login Page Down",
+      "status": "investigating",
+      "created_at": "2026-11-30T12:38:43.522-08:00",
+      "updated_at": "2026-11-30T13:01:27.501-08:00",
+      "monitoring_at": null,
+      "resolved_at": null,
+      "impact": "critical",
+      "shortlink": "https://stspg.io/rr7zfp05q51g",
+      "started_at": "2026-11-30T12:38:43.512-08:00",
+      "page_id": "dm5h7g8csh93",
+      "incident_updates": [
+        {
+          "id": "9817jd5l9tvv",
+          "status": "investigating",
+          "body": "We are currently investigating an issue which involves us taking our sign-up page for Online Mart, offline.",
+          "incident_id": "hkvq7qkyxjk1",
+          "created_at": "2026-11-30T12:38:43.631-08:00",
+          "updated_at": "2026-11-30T12:38:43.631-08:00",
+          "display_at": "2026-11-30T12:38:43.631-08:00",
+          "affected_components": [
+            {
+              "code": "3j21h38n1rd1",
+              "name": "Acquirers - TD",
+              "old_status": "operational",
+              "new_status": "partial_outage"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "3j21h38n1rd1",
+          "name": "TD",
+          "status": "partial_outage",
+          "created_at": "2018-09-17T14:58:10.538-07:00",
+          "updated_at": "2026-11-30T13:36:51.507-08:00",
+          "position": 1,
+          "description": "Credit card processing for TD merchants",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "2k8htkqk5ghw",
+          "page_id": "dm5h7g8csh93",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
     }
   ],
+  "scheduled_maintenances": [],
   "status": {
-    "indicator": "none",
-    "description": "All Systems Operational"
+    "indicator": "major",
+    "description": "Partial System Outage"
   }
 }
