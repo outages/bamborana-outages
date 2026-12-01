@@ -4,7 +4,7 @@
     "name": "Bambora North America",
     "url": "https://status.na.bambora.com",
     "time_zone": "America/Los_Angeles",
-    "updated_at": "2026-11-30T13:36:51.824-08:00"
+    "updated_at": "2026-12-01T01:24:25.401-08:00"
   },
   "components": [
     {
@@ -82,7 +82,7 @@
       "name": "Batch and Bank to Bank Payments",
       "status": "partial_outage",
       "created_at": "2018-09-28T13:19:54.879-07:00",
-      "updated_at": "2026-11-30T13:36:51.549-08:00",
+      "updated_at": "2026-11-30T14:46:00.510-08:00",
       "position": 3,
       "description": "Batch and bank to bank related products and services including Batch Payment and Reporting APIs.",
       "showcase": false,
@@ -172,7 +172,7 @@
       "name": "Merchant Portal",
       "status": "partial_outage",
       "created_at": "2018-09-12T15:38:07.395-07:00",
-      "updated_at": "2026-11-30T13:36:51.673-08:00",
+      "updated_at": "2026-11-30T14:46:00.537-08:00",
       "position": 6,
       "description": "https://web.na.bambora.com/admin",
       "showcase": false,
@@ -245,11 +245,177 @@
   ],
   "incidents": [
     {
+      "id": "6rxkppnlqrr2",
+      "name": "Transactions are erroring out (500 series)",
+      "status": "monitoring",
+      "created_at": "2026-11-30T16:24:04.003-08:00",
+      "updated_at": "2026-11-30T18:25:57.802-08:00",
+      "monitoring_at": "2026-11-30T18:25:57.778-08:00",
+      "resolved_at": null,
+      "impact": "major",
+      "shortlink": "https://stspg.io/y96nsxfcwczq",
+      "started_at": "2026-11-30T16:24:03.995-08:00",
+      "page_id": "dm5h7g8csh93",
+      "incident_updates": [
+        {
+          "id": "0n546cvrv6lz",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "6rxkppnlqrr2",
+          "created_at": "2026-11-30T18:25:57.778-08:00",
+          "updated_at": "2026-11-30T18:25:57.778-08:00",
+          "display_at": "2026-11-30T18:25:57.778-08:00",
+          "affected_components": [
+            {
+              "code": "lmm3y57mtffz",
+              "name": "Credit and Debit Card Payments",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "rg85txwz2cr1",
+          "status": "identified",
+          "body": "Merchants may experience intermittent errors while the platform restoration progresses",
+          "incident_id": "6rxkppnlqrr2",
+          "created_at": "2026-11-30T16:24:04.057-08:00",
+          "updated_at": "2026-11-30T16:24:04.057-08:00",
+          "display_at": "2026-11-30T16:24:04.057-08:00",
+          "affected_components": [
+            {
+              "code": "lmm3y57mtffz",
+              "name": "Credit and Debit Card Payments",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "lmm3y57mtffz",
+          "name": "Credit and Debit Card Payments",
+          "status": "partial_outage",
+          "created_at": "2018-09-12T15:38:07.373-07:00",
+          "updated_at": "2026-11-30T13:36:51.395-08:00",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": null,
+          "page_id": "dm5h7g8csh93",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "hkvq7qkyxjk1",
+      "name": "Online Mart Login Page Down",
+      "status": "monitoring",
+      "created_at": "2026-11-30T12:38:43.522-08:00",
+      "updated_at": "2026-11-30T14:46:20.187-08:00",
+      "monitoring_at": "2026-11-30T14:04:14.881-08:00",
+      "resolved_at": null,
+      "impact": "critical",
+      "shortlink": "https://stspg.io/rr7zfp05q51g",
+      "started_at": "2026-11-30T12:38:43.512-08:00",
+      "page_id": "dm5h7g8csh93",
+      "incident_updates": [
+        {
+          "id": "kknx6x4bx56z",
+          "status": "monitoring",
+          "body": "We are continuing to monitor for any further issues.",
+          "incident_id": "hkvq7qkyxjk1",
+          "created_at": "2026-11-30T14:46:20.185-08:00",
+          "updated_at": "2026-11-30T14:46:20.185-08:00",
+          "display_at": "2026-11-30T14:46:20.185-08:00",
+          "affected_components": [
+            {
+              "code": "3j21h38n1rd1",
+              "name": "Acquirers - TD",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "nvnw182cdy5q",
+          "status": "monitoring",
+          "body": "The Sign-up page is back online. \nTest accounts are still unable to be created.",
+          "incident_id": "hkvq7qkyxjk1",
+          "created_at": "2026-11-30T14:04:14.881-08:00",
+          "updated_at": "2026-11-30T14:04:14.881-08:00",
+          "display_at": "2026-11-30T14:04:14.881-08:00",
+          "affected_components": [
+            {
+              "code": "3j21h38n1rd1",
+              "name": "Acquirers - TD",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "9817jd5l9tvv",
+          "status": "investigating",
+          "body": "We are currently investigating an issue which involves us taking our sign-up page for Online Mart, offline.",
+          "incident_id": "hkvq7qkyxjk1",
+          "created_at": "2026-11-30T12:38:43.631-08:00",
+          "updated_at": "2026-11-30T12:38:43.631-08:00",
+          "display_at": "2026-11-30T12:38:43.631-08:00",
+          "affected_components": [
+            {
+              "code": "3j21h38n1rd1",
+              "name": "Acquirers - TD",
+              "old_status": "operational",
+              "new_status": "partial_outage"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "3j21h38n1rd1",
+          "name": "TD",
+          "status": "partial_outage",
+          "created_at": "2018-09-17T14:58:10.538-07:00",
+          "updated_at": "2026-11-30T13:36:51.507-08:00",
+          "position": 1,
+          "description": "Credit card processing for TD merchants",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "2k8htkqk5ghw",
+          "page_id": "dm5h7g8csh93",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
       "id": "txs9xkpkrkp5",
       "name": "Unscheduled Maintenance",
       "status": "monitoring",
       "created_at": "2026-11-30T13:01:27.083-08:00",
-      "updated_at": "2026-11-30T13:36:51.807-08:00",
+      "updated_at": "2026-11-30T14:46:00.599-08:00",
       "monitoring_at": "2026-11-30T13:35:06.117-08:00",
       "resolved_at": null,
       "impact": "critical",
@@ -257,6 +423,104 @@
       "started_at": "2026-11-30T13:01:27.062-08:00",
       "page_id": "dm5h7g8csh93",
       "incident_updates": [
+        {
+          "id": "qf2pczjn3zd8",
+          "status": "monitoring",
+          "body": "We are continuing to monitor for any further issues.",
+          "incident_id": "txs9xkpkrkp5",
+          "created_at": "2026-11-30T14:46:00.596-08:00",
+          "updated_at": "2026-11-30T14:46:00.596-08:00",
+          "display_at": "2026-11-30T14:46:00.596-08:00",
+          "affected_components": [
+            {
+              "code": "lmm3y57mtffz",
+              "name": "Credit and Debit Card Payments",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "jbg5nd57jz6q",
+              "name": "Merchant Portal",
+              "old_status": "operational",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "jn3qknr2znhd",
+              "name": "Batch and Bank to Bank Payments",
+              "old_status": "operational",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "3j21h38n1rd1",
+              "name": "Acquirers - TD",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "tpvhhtslhvh3",
+              "name": "Acquirers - First Data",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "yn0x5x1xp24s",
+              "name": "Acquirers - Global Payments",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "md5ddnfxqw6t",
+              "name": "Acquirers - Elavon",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "2lwzc7k0f33q",
+              "name": "Acquirers - Chase Paymentech",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "k7n48rhgv5lh",
+              "name": "Acquirers - TSYS (Vital)",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "zf6c01sl8prx",
+              "name": "Acquirers - Desjardins",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "9bd3lt5dj8yk",
+              "name": "Acquirers - Interac Online",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "d4bgz01l6nt2",
+              "name": "Onboarding",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "lrvwsh919pgt",
+              "name": "Fraud Defence",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "x73lwmcxxgmk",
+              "name": "Customer Care",
+              "old_status": "partial_outage",
+              "new_status": "partial_outage"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
         {
           "id": "rz6k4lms7cwj",
           "status": "monitoring",
@@ -701,7 +965,7 @@
           "name": "Batch and Bank to Bank Payments",
           "status": "partial_outage",
           "created_at": "2018-09-28T13:19:54.879-07:00",
-          "updated_at": "2026-11-30T13:36:51.549-08:00",
+          "updated_at": "2026-11-30T14:46:00.510-08:00",
           "position": 3,
           "description": "Batch and bank to bank related products and services including Batch Payment and Reporting APIs.",
           "showcase": false,
@@ -791,7 +1055,7 @@
           "name": "Merchant Portal",
           "status": "partial_outage",
           "created_at": "2018-09-12T15:38:07.395-07:00",
-          "updated_at": "2026-11-30T13:36:51.673-08:00",
+          "updated_at": "2026-11-30T14:46:00.537-08:00",
           "position": 6,
           "description": "https://web.na.bambora.com/admin",
           "showcase": false,
@@ -854,133 +1118,6 @@
           "updated_at": "2026-11-30T13:36:51.757-08:00",
           "position": 8,
           "description": "Interac Online processing for CT-Payment merchants",
-          "showcase": false,
-          "start_date": null,
-          "group_id": "2k8htkqk5ghw",
-          "page_id": "dm5h7g8csh93",
-          "group": false,
-          "only_show_if_degraded": false
-        }
-      ],
-      "reminder_intervals": null
-    },
-    {
-      "id": "v55c1sg98cp8",
-      "name": "Merchant Portal for Batch Processing",
-      "status": "investigating",
-      "created_at": "2026-11-30T12:47:41.361-08:00",
-      "updated_at": "2026-11-30T13:01:27.510-08:00",
-      "monitoring_at": null,
-      "resolved_at": null,
-      "impact": "critical",
-      "shortlink": "https://stspg.io/qlr7hpwsbrj3",
-      "started_at": "2026-11-30T12:47:41.353-08:00",
-      "page_id": "dm5h7g8csh93",
-      "incident_updates": [
-        {
-          "id": "j1hw35dtvzdq",
-          "status": "investigating",
-          "body": "Batch files are still uploading as normal. The ability to view these batches in the merchant portal is temporarily down. We are deploying a fix for this.",
-          "incident_id": "v55c1sg98cp8",
-          "created_at": "2026-11-30T12:47:41.476-08:00",
-          "updated_at": "2026-11-30T12:47:41.476-08:00",
-          "display_at": "2026-11-30T12:47:41.476-08:00",
-          "affected_components": [
-            {
-              "code": "jbg5nd57jz6q",
-              "name": "Merchant Portal",
-              "old_status": "operational",
-              "new_status": "partial_outage"
-            },
-            {
-              "code": "jn3qknr2znhd",
-              "name": "Batch and Bank to Bank Payments",
-              "old_status": "operational",
-              "new_status": "partial_outage"
-            }
-          ],
-          "deliver_notifications": false,
-          "custom_tweet": null,
-          "tweet_id": null
-        }
-      ],
-      "components": [
-        {
-          "id": "jn3qknr2znhd",
-          "name": "Batch and Bank to Bank Payments",
-          "status": "partial_outage",
-          "created_at": "2018-09-28T13:19:54.879-07:00",
-          "updated_at": "2026-11-30T13:36:51.549-08:00",
-          "position": 3,
-          "description": "Batch and bank to bank related products and services including Batch Payment and Reporting APIs.",
-          "showcase": false,
-          "start_date": null,
-          "group_id": null,
-          "page_id": "dm5h7g8csh93",
-          "group": false,
-          "only_show_if_degraded": false
-        },
-        {
-          "id": "jbg5nd57jz6q",
-          "name": "Merchant Portal",
-          "status": "partial_outage",
-          "created_at": "2018-09-12T15:38:07.395-07:00",
-          "updated_at": "2026-11-30T13:36:51.673-08:00",
-          "position": 6,
-          "description": "https://web.na.bambora.com/admin",
-          "showcase": false,
-          "start_date": null,
-          "group_id": null,
-          "page_id": "dm5h7g8csh93",
-          "group": false,
-          "only_show_if_degraded": false
-        }
-      ],
-      "reminder_intervals": null
-    },
-    {
-      "id": "hkvq7qkyxjk1",
-      "name": "Online Mart Login Page Down",
-      "status": "investigating",
-      "created_at": "2026-11-30T12:38:43.522-08:00",
-      "updated_at": "2026-11-30T13:01:27.501-08:00",
-      "monitoring_at": null,
-      "resolved_at": null,
-      "impact": "critical",
-      "shortlink": "https://stspg.io/rr7zfp05q51g",
-      "started_at": "2026-11-30T12:38:43.512-08:00",
-      "page_id": "dm5h7g8csh93",
-      "incident_updates": [
-        {
-          "id": "9817jd5l9tvv",
-          "status": "investigating",
-          "body": "We are currently investigating an issue which involves us taking our sign-up page for Online Mart, offline.",
-          "incident_id": "hkvq7qkyxjk1",
-          "created_at": "2026-11-30T12:38:43.631-08:00",
-          "updated_at": "2026-11-30T12:38:43.631-08:00",
-          "display_at": "2026-11-30T12:38:43.631-08:00",
-          "affected_components": [
-            {
-              "code": "3j21h38n1rd1",
-              "name": "Acquirers - TD",
-              "old_status": "operational",
-              "new_status": "partial_outage"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        }
-      ],
-      "components": [
-        {
-          "id": "3j21h38n1rd1",
-          "name": "TD",
-          "status": "partial_outage",
-          "created_at": "2018-09-17T14:58:10.538-07:00",
-          "updated_at": "2026-11-30T13:36:51.507-08:00",
-          "position": 1,
-          "description": "Credit card processing for TD merchants",
           "showcase": false,
           "start_date": null,
           "group_id": "2k8htkqk5ghw",
