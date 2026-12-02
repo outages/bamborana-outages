@@ -4,7 +4,7 @@
     "name": "Bambora North America",
     "url": "https://status.na.bambora.com",
     "time_zone": "America/Los_Angeles",
-    "updated_at": "2026-12-01T01:24:25.401-08:00"
+    "updated_at": "2026-12-01T23:34:38.691-08:00"
   },
   "components": [
     {
@@ -245,30 +245,30 @@
   ],
   "incidents": [
     {
-      "id": "6rxkppnlqrr2",
-      "name": "Transactions are erroring out (500 series)",
+      "id": "hkvq7qkyxjk1",
+      "name": "Online-Mart Signup Down",
       "status": "monitoring",
-      "created_at": "2026-11-30T16:24:04.003-08:00",
-      "updated_at": "2026-11-30T18:25:57.802-08:00",
-      "monitoring_at": "2026-11-30T18:25:57.778-08:00",
+      "created_at": "2026-11-30T12:38:43.522-08:00",
+      "updated_at": "2026-12-01T09:11:55.146-08:00",
+      "monitoring_at": "2026-11-30T14:04:14.000-08:00",
       "resolved_at": null,
-      "impact": "major",
-      "shortlink": "https://stspg.io/y96nsxfcwczq",
-      "started_at": "2026-11-30T16:24:03.995-08:00",
+      "impact": "critical",
+      "shortlink": "https://stspg.io/rr7zfp05q51g",
+      "started_at": "2026-11-30T12:38:43.512-08:00",
       "page_id": "dm5h7g8csh93",
       "incident_updates": [
         {
-          "id": "0n546cvrv6lz",
+          "id": "dc27m07rscsk",
           "status": "monitoring",
-          "body": "A fix has been implemented and we are monitoring the results.",
-          "incident_id": "6rxkppnlqrr2",
-          "created_at": "2026-11-30T18:25:57.778-08:00",
-          "updated_at": "2026-11-30T18:25:57.778-08:00",
-          "display_at": "2026-11-30T18:25:57.778-08:00",
+          "body": "We are continuing to monitor for any further issues.",
+          "incident_id": "hkvq7qkyxjk1",
+          "created_at": "2026-12-01T09:11:29.536-08:00",
+          "updated_at": "2026-12-01T09:11:29.536-08:00",
+          "display_at": "2026-12-01T09:11:29.536-08:00",
           "affected_components": [
             {
-              "code": "lmm3y57mtffz",
-              "name": "Credit and Debit Card Payments",
+              "code": "3j21h38n1rd1",
+              "name": "Acquirers - TD",
               "old_status": "partial_outage",
               "new_status": "partial_outage"
             }
@@ -277,59 +277,6 @@
           "custom_tweet": null,
           "tweet_id": null
         },
-        {
-          "id": "rg85txwz2cr1",
-          "status": "identified",
-          "body": "Merchants may experience intermittent errors while the platform restoration progresses",
-          "incident_id": "6rxkppnlqrr2",
-          "created_at": "2026-11-30T16:24:04.057-08:00",
-          "updated_at": "2026-11-30T16:24:04.057-08:00",
-          "display_at": "2026-11-30T16:24:04.057-08:00",
-          "affected_components": [
-            {
-              "code": "lmm3y57mtffz",
-              "name": "Credit and Debit Card Payments",
-              "old_status": "partial_outage",
-              "new_status": "partial_outage"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        }
-      ],
-      "components": [
-        {
-          "id": "lmm3y57mtffz",
-          "name": "Credit and Debit Card Payments",
-          "status": "partial_outage",
-          "created_at": "2018-09-12T15:38:07.373-07:00",
-          "updated_at": "2026-11-30T13:36:51.395-08:00",
-          "position": 1,
-          "description": null,
-          "showcase": false,
-          "start_date": null,
-          "group_id": null,
-          "page_id": "dm5h7g8csh93",
-          "group": false,
-          "only_show_if_degraded": false
-        }
-      ],
-      "reminder_intervals": null
-    },
-    {
-      "id": "hkvq7qkyxjk1",
-      "name": "Online Mart Login Page Down",
-      "status": "monitoring",
-      "created_at": "2026-11-30T12:38:43.522-08:00",
-      "updated_at": "2026-11-30T14:46:20.187-08:00",
-      "monitoring_at": "2026-11-30T14:04:14.881-08:00",
-      "resolved_at": null,
-      "impact": "critical",
-      "shortlink": "https://stspg.io/rr7zfp05q51g",
-      "started_at": "2026-11-30T12:38:43.512-08:00",
-      "page_id": "dm5h7g8csh93",
-      "incident_updates": [
         {
           "id": "kknx6x4bx56z",
           "status": "monitoring",
@@ -353,11 +300,11 @@
         {
           "id": "nvnw182cdy5q",
           "status": "monitoring",
-          "body": "The Sign-up page is back online. \nTest accounts are still unable to be created.",
+          "body": "Sign-up and test sign-ups at this time have been disabled.",
           "incident_id": "hkvq7qkyxjk1",
           "created_at": "2026-11-30T14:04:14.881-08:00",
-          "updated_at": "2026-11-30T14:04:14.881-08:00",
-          "display_at": "2026-11-30T14:04:14.881-08:00",
+          "updated_at": "2026-12-01T05:59:47.958-08:00",
+          "display_at": "2026-11-30T14:04:14.000-08:00",
           "affected_components": [
             {
               "code": "3j21h38n1rd1",
